@@ -1,0 +1,195 @@
+Relay Track SDK License Agreement
+
+Effective date: November 16, 2026.
+Copyright (c) 2026 NELCO INDUSTRIES LLC. All rights reserved.
+
+1. Parties, scope and service terms
+
+This agreement is between NELCO INDUSTRIES LLC, an Indiana limited liability
+company operating Relay Track ("Company"), and the individual or organization
+using the SDK ("you"). It governs the Relay Track software development kits and
+accompanying Company documentation (together, the "SDK"). If you act for an
+organization, you must have authority to bind it. This is a proprietary,
+source-available commercial
+license, not an open-source license. Public availability does not grant rights
+beyond this agreement. Do not use the SDK if you do not accept this agreement.
+
+Access to Relay Track services remains subject to your authorized account,
+applicable subscription or evaluation authorization, the Relay Track Terms of
+Service at https://therelaytrack.com/terms ("Service Terms"), and the Privacy
+Policy at https://therelaytrack.com/privacy. This agreement supplements those
+terms and does not grant service access, waive fees, or authorize payment
+execution. The Privacy Policy describes processing; it is not an additional
+license grant. A separate written agreement signed by the Company controls any
+expressly conflicting provision. Otherwise this agreement controls SDK-specific
+copying, embedding and inspection rights, and the Service Terms control service
+access, subscriptions and operation. Do not read either agreement to withdraw
+the SDK rights expressly granted here.
+
+2. Limited license and permitted integration
+
+While you comply with this agreement and are authorized to integrate with Relay
+Track, the Company grants you a limited, non-exclusive, non-transferable,
+non-sublicensable license, except for the embedded-app permission below, to:
+
+(a) download and use the SDK solely to integrate applications you own or are
+authorized to develop or operate ("Your Applications") with Relay Track;
+(b) make reasonable internal copies for development, testing, troubleshooting,
+security review, backups, CI/CD, builds and deployment;
+(c) compile, link, bundle, embed or otherwise incorporate the SDK into Your
+Applications, and distribute those applications, including through app stores;
+(d) inspect, analyze and debug SDK source or binaries, and make changes reasonably
+necessary for authorized integration, security remediation or interoperability
+with Relay Track, subject to the restrictions below.
+
+Your employees, contractors and build/deployment providers may exercise these
+rights on your behalf solely for those purposes, subject to obligations consistent
+with this agreement. You remain responsible for their compliance. Internal
+repositories, CI caches and necessary backup copies are permitted; publishing
+the standalone SDK or a modified SDK for general reuse is not.
+
+You may permit app stores, distributors and end users to copy, distribute and
+execute the SDK only as incorporated into Your Applications and as necessary
+to distribute and use those applications. This limited downstream permission
+does not permit extracting, reselling, sublicensing or independently distributing
+the SDK for another integration. Your app license must not purport to grant
+ownership of or broader independent rights to the SDK. This agreement does not
+require making your own application code public or licensing it to the Company.
+
+3. Restrictions and reserved rights
+
+Except as expressly permitted above, in a separate Company-signed agreement, by
+an applicable third-party license, or by law that cannot be excluded, you must not:
+
+(a) redistribute the SDK standalone, as a substitute or competing SDK, or in a
+general-purpose SDK collection; resell or independently commercially distribute
+it; or transfer or sublicense it beyond the embedded-app permission;
+(b) use the SDK, its source, or adaptations of it to create, train, derive or
+materially assist a competing affiliate-attribution, commission-tracking,
+referral-infrastructure or payout platform, including supplying it as training
+material for that purpose. Merely developing or selling Your Applications,
+integrating third-party services, or conducting permitted inspection, security
+review and interoperability debugging is not competitive reuse under this clause;
+(c) remove or alter copyright, license, trademark or other proprietary notices;
+falsely claim authorship or ownership of the SDK or its adaptations; or imply
+Company endorsement. You may accurately identify your own modifications;
+(d) circumvent Relay Track authentication, authorization, usage limits, fraud
+controls or service restrictions, or use credentials, SDK internals, protocols or
+service interfaces for access or activity outside your authorized integration;
+(e) use the SDK unlawfully or infringe another person's rights.
+
+Reasonable SDK inspection, debugging, backup, CI/CD, security review and authorized
+interoperability are not prohibited reverse engineering. These permissions do not
+authorize probing or disrupting production services, accessing other customers'
+data, or bypassing service controls. Report suspected vulnerabilities privately
+to support@therelaytrack.com without including credentials or customer data.
+
+4. Ownership, visibility and architecture
+
+The Company and its licensors retain ownership of the SDK, Company technology
+and associated intellectual property. No ownership, patent or trademark right
+is transferred except the limited rights necessarily granted to exercise this
+license. Your pre-existing application code and independently developed materials
+remain yours; no assignment of your original integration changes is required.
+Company rights in the underlying SDK remain reserved in any adaptation.
+
+SDK source and binaries may be downloaded, read, inspected and reverse engineered
+in practice. This agreement does not claim that they are secret, encrypted or
+technically inaccessible. Access modifiers and obscurity are not security controls.
+SDKs collect and deliver installation/referral evidence. Authoritative attribution,
+fraud controls, commission calculations, payout eligibility, payment execution,
+billing logic and financial state remain server-side. Public identifiers, hostnames
+and protocols are not service credentials or authorization.
+
+5. Third-party components and data responsibilities
+
+Third-party software remains owned by its respective rights holders and governed
+by its own licenses, including applicable notices in THIRD_PARTY_NOTICES.md.
+Nothing here restricts rights granted directly under those licenses or claims
+Company ownership of those components. Preserve required notices when distributing
+Your Applications. The SDK does not grant rights to third-party services or assets.
+
+You remain responsible for lawful app data collection, consent, disclosures and
+security, as described in the Service Terms, Privacy Policy and SDK privacy notes.
+Do not embed provider secrets, administrative credentials, private keys or other
+production secrets in a client application. This license is not a data-processing
+agreement or a representation of regulatory compliance.
+
+6. Warranties, service and liability
+
+Subject to any express Company-signed commitments and non-excludable rights, the
+SDK is provided "AS IS" and "AS AVAILABLE" to the maximum extent permitted by law,
+without express or implied warranties, including merchantability, fitness for a
+particular purpose and non-infringement. The Company does not guarantee uninterrupted,
+error-free, perfectly accurate or incident-free operation, compatibility with every
+host or provider, perfect attribution, revenue or payment acceptance. Support and
+service commitments are those expressly agreed under the Service Terms or a
+separate Company-signed agreement; this license adds no uptime commitment.
+
+To the maximum extent permitted by law, the Company and its members, managers,
+officers, employees, contractors and agents are not liable for indirect,
+incidental, special, consequential, exemplary or punitive damages, or lost profits,
+revenue, goodwill or business opportunities, even if advised of their possibility.
+
+The existing Service Terms' limitation applies to SDK-related claims as well:
+aggregate liability of the Company and those persons arising out of or relating
+to the SDK, service or these agreements will not exceed the greater of US $100 or
+the Relay Track subscription fees you paid to the Company during the 12 months
+immediately preceding the event giving rise to the claim. Affiliate payment
+amounts, provider fees and customer app revenue are not subscription fees. This
+is the same aggregate cap shared with the Service Terms, not an additional or
+per-claim cap, and applies regardless of legal theory.
+
+These exclusions and limits do not limit liability for fraud, willful misconduct,
+gross negligence, death or personal injury caused by negligence, or any liability,
+right or remedy that cannot lawfully be excluded or limited. They do not eliminate
+an express obligation to refund a charge or pay an amount legally owed. They do
+not create a personal guarantee or shield anyone from their own non-excludable
+liability. Mandatory statutory rights remain unaffected.
+
+7. Termination and existing app distributions
+
+You may terminate this agreement by ending new SDK use and distribution, subject
+to the retention and historical-app provisions below. The Company may terminate
+for a material breach that remains unresolved after notice and a reasonable
+opportunity to cure where practicable, or that cannot reasonably be remedied.
+The license for new integration, development and distribution ends when your
+authorization to use Relay Track ends. Service suspension, termination and any
+urgent protective action remain governed by the Service Terms.
+
+After termination, stop new SDK integrations and standalone use or distribution.
+You may retain copies required by law, ordinary backup cycles, or records of
+previously distributed builds, subject to the continuing restrictions. You may
+inspect and maintain existing builds to disable Relay Track calls or remove the
+SDK safely. You must stop unauthorized service access; historical binaries grant
+no continuing right to access Relay Track services.
+
+You are not required solely because of termination to recall, remotely delete or
+force end users to remove application binaries lawfully distributed before
+termination. End users and distribution channels may retain, execute and redeliver
+those existing binaries without new Relay Track service authorization. This
+limited survival does not permit new SDK-enabled releases, continued unauthorized
+service calls, or competing reuse. A mandatory legal order may require other action.
+Ownership, restrictions, third-party rights, permitted historical retention and
+distribution, disclaimers, liability limits, accrued obligations and dispute terms
+survive to the extent necessary to give them effect.
+
+8. Governing law, notices and general terms
+
+Consistent with the existing Service Terms, Indiana law governs without conflict-
+of-law rules selecting another jurisdiction. Subject to mandatory applicable law,
+the parties consent to exclusive jurisdiction of state and federal courts located
+in or serving Indiana, United States. No mandatory arbitration or class-action
+waiver is created, and no mandatory forum or protection is displaced.
+
+Subject to applicable law, legal notices under this Agreement may be delivered
+to the Company at support@therelaytrack.com or through another contact method
+the Company formally designates in the Relay Track Terms of Service at
+https://therelaytrack.com/terms. Service notices otherwise follow the Service Terms.
+
+A provision found unenforceable will be limited only as necessary; the remainder
+continues in effect. Failure to enforce is not a waiver. New license versions do
+not retroactively change accrued rights or the historical-binary permission in
+this version; applicable service changes follow the Service Terms. All rights
+not expressly granted are reserved. A separate written Company agreement is
+required for broader rights; downloading source is not such an agreement.

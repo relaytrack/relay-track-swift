@@ -1,0 +1,102 @@
+{
+  "allowed": [
+    "https://links.example.test/referral"
+  ],
+  "cases": [
+    {
+      "name": "valid",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": true
+    },
+    {
+      "name": "uppercase_token",
+      "url": "https://links.example.test/referral?relay_click_id=123E4567-E89B-42D3-A456-426614174000",
+      "accepted": true
+    },
+    {
+      "name": "encoded_key",
+      "url": "https://links.example.test/referral?%72elay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": true
+    },
+    {
+      "name": "wrong_host",
+      "url": "https://evil.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "extra",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000&x=1",
+      "accepted": false
+    },
+    {
+      "name": "duplicate",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000&relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "fragment",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000#token",
+      "accepted": false
+    },
+    {
+      "name": "credentials",
+      "url": "https://user@links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "port",
+      "url": "https://links.example.test:443/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "whitespace",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000 ",
+      "accepted": false
+    },
+    {
+      "name": "bad_uuid",
+      "url": "https://links.example.test/referral?relay_click_id=no",
+      "accepted": false
+    },
+    {
+      "name": "bad_escape",
+      "url": "https://links.example.test/referral?relay_click_id=%XX",
+      "accepted": false
+    },
+    {
+      "name": "traversal",
+      "url": "https://links.example.test/x/../referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "newline",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000\n",
+      "accepted": false
+    },
+    {
+      "name": "unicode",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000\u202e",
+      "accepted": false
+    },
+    {
+      "name": "http",
+      "url": "http://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "wrong_key",
+      "url": "https://links.example.test/referral?click=123e4567-e89b-42d3-a456-426614174000",
+      "accepted": false
+    },
+    {
+      "name": "missing",
+      "url": "https://links.example.test/referral",
+      "accepted": false
+    },
+    {
+      "name": "too_long",
+      "url": "https://links.example.test/referral?relay_click_id=123e4567-e89b-42d3-a456-426614174000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "accepted": false
+    }
+  ]
+}
